@@ -1,1 +1,4 @@
-print("hii buddy")
+name=input("enter your name :- ")
+
+print("hii " , name)
+
